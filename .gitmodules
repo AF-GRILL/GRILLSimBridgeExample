@@ -1,4 +1,4 @@
-[submodule "Plugins/DISPluginForUnreal"]
-	path = Plugins/DISPluginForUnreal
-	url = https://github.com/AF-GRILL/DISPluginForUnreal.git
-	branch = ue5
+[submodule "GRILLSimBridge"]
+	path = Plugins/GRILLSimBridge
+	url = https://github.com/AF-GRILL/GRILLSimBridge.git
+	branch = legacy/ue5-dis
