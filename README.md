@@ -1,11 +1,11 @@
 # Purpose
 
-- The GRILLSimBridgeExample project is an demo project for the GRILL SimBridge plugin, showing how to utilize features of the plugin.
+- The GRILLSimBridgeExample project is a demo project for the GRILL SimBridge plugin, showing how to utilize features of the plugin.
 
 ## Get Started
 
 - This example project utilizes Unreal Engine 5.8.
-- [Clone this repository](# Cloning This Repository)
+- [Clone this repository](#cloning-this-repository)
 - Open GRILLSimBridgeExample\GRILLSimBridgeExample.uproject and allow it to build modules.
 
 ## Cloning This Repository
