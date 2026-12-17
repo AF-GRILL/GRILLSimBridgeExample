@@ -1,0 +1,4 @@
+[submodule "Plugins/GRILLSimBridge"]
+	path = Plugins/GRILLSimBridge
+	url = https://github.com/AF-GRILL/GRILLSimBridge.git
+	branch = main
